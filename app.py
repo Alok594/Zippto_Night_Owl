@@ -3,6 +3,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Zippto Night Owl", layout="wide")
 st.title("Zippto Night Owl dashboard")
+st.markdown("**Built by Alok**)
 
 @st.cache_data
 def load():
@@ -53,7 +54,7 @@ st.dataframe(summary("store_id"), width="stretch")
 st.caption("Night = 00:00-04:00 IST. Night store cost (since 28 Sep) is spread over that city-week's night orders. "
            "Repeat rate = customers with 2+ orders within the current selection.")
 
-st.subheader("Ask the data (simple keyword search)")
+st.subheader("Ask the data ")
 q = st.text_input("Example: margin by city at night").lower()
 if q:
     a = load()
