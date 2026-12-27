@@ -3,7 +3,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Zippto Night Owl", layout="wide")
 st.title("Zippto Night Owl dashboard")
-st.markdown("**Built by Alok**)
+st.markdown("**Built by Alok**")
 
 @st.cache_data
 def load():
